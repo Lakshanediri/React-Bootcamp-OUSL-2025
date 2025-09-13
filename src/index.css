@@ -1,0 +1,59 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #6285e5;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+
+.card{
+  background-color: white;
+  border-radius: 20px;
+  height: 620px;
+  width: 730px;
+  margin-left: 50px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+}
+
+
+h1{
+  text-align: justify;
+  margin-left: 30px;
+  color: rgb(128, 64, 93);
+  font-size: 50px;
+  margin-top: -10px;
+
+}
+
+img{
+  align-content: center;
+  margin-left: 30px;
+  margin-top: 30px;
+  border-radius: 20px;
+  height: 500px;
+  width: 650px;
+}
+
+p{
+  margin-top: -40px;
+  margin-left: 30px;
+  color: black;
+}
+
+button{
+
+    color: blue;
+    background-color: black;
+    width: 80px;
+    height: 40px;
+}
